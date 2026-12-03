@@ -1,4 +1,4 @@
-# ❄️ Discord Auto Sender — Winter Edition
+# ❄️ Discord Auto Sender
 
 ![Version](https://img.shields.io/badge/Version-2.6.1-4285F4?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
